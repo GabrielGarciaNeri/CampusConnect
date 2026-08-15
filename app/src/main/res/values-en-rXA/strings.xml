@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Campus Connect</string>
+    <string name="app_title">[Çämþûš Çöñnèçţ one two]</string>
+    <string name="app_subtitle">[Ŗèšöûŕçèš fõŕ ìñţèŕñåţìöñål šţûƌèñţš one two three]</string>
+
+    <string name="resource_intl_office_name">[Ìñţèŕñåţìöñål Šţûƌèñţ Öƒƒìçè one two]</string>
+    <string name="resource_intl_office_category">[Åƌvìšìñĝ one]</string>
+    <string name="resource_intl_office_hours">[9:00 ÅM - 5:00 ÞM one]</string>
+
+    <string name="resource_library_name">[Måìñ Lìßŕåŕý one]</string>
+    <string name="resource_library_category">[Šţûƌý Šþåçè one]</string>
+    <string name="resource_library_hours">[7:00 ÅM - 11:00 ÞM one]</string>
+
+    <string name="resource_veterans_name">[Ѵèţèŕåñš Ŕèšöûŕçè Çèñţèŕ one two]</string>
+    <string name="resource_veterans_category">[Šûþþöŕţ Šèŕѵìçèš one]</string>
+    <string name="resource_veterans_hours">[8:00 ÅM - 6:00 ÞM one]</string>
+    <string name="hours_label">[Ĥöûŕš: %1$s one]</string>
+    <string name="last_updated_label">[Låšţ ûþƌåţèƌ: %1$s one two]</string>
+    <string name="fee_label">[Fèè: %1$s one]</string>
+
+    <plurals name="review_count">
+        <item quantity="one">[%1$d ŕèѵìèŵ one]</item>
+        <item quantity="other">[%1$d ŕèѵìèŵš one two]</item>
+    </plurals>
+    <string name="resource_tutoring_name">[Ţûţöŕìñĝ Çèñţèŕ one two]</string>
+    <string name="resource_tutoring_category">[Åçåƌèmìç Šûþþöŕţ one two]</string>
+    <string name="resource_tutoring_hours">[10:00 ÅM - 7:00 ÞM one]</string>
+</resources>

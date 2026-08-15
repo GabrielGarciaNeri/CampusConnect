@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Campus Connect</string>
+    <string name="app_title">Campus Connect</string>
+    <string name="app_subtitle">Recursos para estudiantes internacionales</string>
+
+    <string name="resource_intl_office_name">Oficina de Estudiantes Internacionales</string>
+    <string name="resource_intl_office_category">Asesoría</string>
+    <string name="resource_intl_office_hours">9:00 AM - 5:00 PM</string>
+
+    <string name="resource_library_name">Biblioteca Principal</string>
+    <string name="resource_library_category">Espacio de Estudio</string>
+    <string name="resource_library_hours">7:00 AM - 11:00 PM</string>
+
+    <string name="resource_veterans_name">Centro de Recursos para Veteranos</string>
+    <string name="resource_veterans_category">Servicios de Apoyo</string>
+    <string name="resource_veterans_hours">8:00 AM - 6:00 PM</string>
+
+    <string name="resource_tutoring_name">Centro de tutorías</string>
+    <string name="resource_tutoring_category">Soporte Académico</string>
+    <string name="resource_tutoring_hours">10:00 AM - 7:00 PM</string>
+
+    <string name="last_updated_label">Última actualización: %1$s</string>
+    <string name="hours_label">Horario: %1$s</string>
+
+    <plurals name="review_count">
+        <item quantity="one">%1$d reseña</item>
+        <item quantity="other">%1$d reseñas</item>
+    </plurals>
+
+    <string name="fee_label">Tarifa: %1$s</string>
+</resources>

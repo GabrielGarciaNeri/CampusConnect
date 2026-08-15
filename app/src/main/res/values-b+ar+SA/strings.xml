@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Campus Connect</string>
+    <string name="app_title">Campus Connect</string>
+    <string name="app_subtitle">الموارد للطلاب الدوليين</string>
+
+    <string name="resource_intl_office_name">مكتب الطلاب الدوليين</string>
+    <string name="resource_intl_office_category">النصيحة</string>
+    <string name="resource_intl_office_hours">9:00 صباحاً - 5:00 مساءً</string>
+
+    <string name="resource_library_name">المكتبة الرئيسية</string>
+    <string name="resource_library_category">مساحة الدراسة</string>
+    <string name="resource_library_hours">صباحاً7:00 - 11:00 مساءً</string>
+
+    <string name="resource_veterans_name">مركز موارد قدامى المحاربين</string>
+    <string name="resource_veterans_category">خدمات الدعم</string>
+    <string name="resource_veterans_hours">صباحاً8:00 - 6:00 مساء</string>
+
+    <string name="resource_tutoring_name">مركز الدروس الخصوصية</string>
+    <string name="resource_tutoring_category">الدعم الأكاديمي</string>
+    <string name="resource_tutoring_hours">صباحاً10:00 - 7:00 مساء</string>
+
+    <string name="last_updated_label">آخر تحديث: %1$s</string>
+    <string name="hours_label">الساعات: %1$s</string>
+
+    <plurals name="review_count">
+        <item quantity="zero">لا توجد تقييمات</item>
+        <item quantity="one">تقييم واحد</item>
+        <item quantity="two">تقييمان</item>
+        <item quantity="few">%1$d تقييمات</item>
+        <item quantity="many">%1$d تقييمًا</item>
+        <item quantity="other">%1$d تقييم</item>
+    </plurals>
+
+    <string name="fee_label">الرسوم: %1$s</string>
+</resources>
